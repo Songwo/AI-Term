@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "ai-nexus"
+version = "0.1.0"
+description = "AI环境管理工具 - 优雅地管理多个AI服务配置"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "ai_nexus"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+typer = "^0.9.0"
+click = ">=8.1,<8.2"
+rich = "^13.7.0"
+questionary = "^2.0.1"
+pydantic = "^2.5.0"
+cryptography = "^41.0.7"
+pyfiglet = "^1.0.2"
+httpx = "^0.28.1"
+
+[tool.poetry.scripts]
+ai-nexus = "ai_nexus.cli:app"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
